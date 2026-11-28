@@ -1,0 +1,21 @@
+Command: python -m pytest -v tests/test_q1b.py -k 'blocking and not nonblocking'
+Timestamp: 2026-11-28T21:17:00+05:00
+Exit code: 0
+------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628
+configfile: pytest.ini
+collecting ... collected 8 items
+
+tests/test_q1b.py::test_compile[blocking] PASSED                         [ 12%]
+tests/test_q1b.py::test_ring_output[blocking] PASSED                     [ 25%]
+tests/test_q1b.py::test_extra_sizes[blocking] PASSED                     [ 37%]
+tests/test_q1b.py::test_no_deadlock_repeated[blocking] PASSED            [ 50%]
+tests/test_q1b.py::test_synchronous_mode[blocking] PASSED                [ 62%]
+tests/test_q1b.py::test_trace[blocking] PASSED                           [ 75%]
+tests/test_q1b.py::test_rejects_p1[blocking] PASSED                      [ 87%]
+tests/test_q1b.py::test_source_rules[blocking] PASSED                    [100%]
+
+============================== 8 passed in 23.42s ==============================

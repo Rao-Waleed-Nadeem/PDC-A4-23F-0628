@@ -1,0 +1,8 @@
+Command: mpirun --oversubscribe -np 4 build/q1b_ring_blocking
+Timestamp: 2026-11-28T21:16:06+05:00
+Exit code: 0
+------------------------------------------------------------
+Process 0: sent 0 to P1, received 3 from P3
+Process 3: sent 3 to P0, received 2 from P2
+Process 1: sent 1 to P2, received 0 from P0
+Process 2: sent 2 to P3, received 1 from P1
