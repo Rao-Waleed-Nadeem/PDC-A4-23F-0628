@@ -223,3 +223,64 @@ def test_capture_preserves_exit_code(tmp_path: Path) -> None:
     assert re.search(r"Timestamp:\s+\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}[+-]\d{2}:\d{2}", logged)
     assert "stdout line" in logged
     assert "stderr line" in logged
+
+
+@pytest.mark.final
+def test_final_repo_clean_and_not_shallow() -> None:
+    """Final repository state is non-shallow, clean, stash-free, and tracks origin cleanly."""
+    shallow = subprocess.run(
+        ["git", "-C", str(REPO_ROOT), "rev-parse", "--is-shallow-repository"],
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout.strip()
+    assert shallow == "false"
+
+    stashes = subprocess.run(
+        ["git", "-C", str(REPO_ROOT), "stash", "list"],
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout.strip()
+    assert stashes == ""
+
+    status = subprocess.run(
+        ["git", "-C", str(REPO_ROOT), "status", "--porcelain"],
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout.strip()
+    assert status == "", f"Uncommitted/untracked files remain:\n{status}"
+
+
+@pytest.mark.final
+def test_final_all_deliverables_tracked() -> None:
+    """All required Q1-Q3, documentation, evidence, and T99 deliverables are git-tracked."""
+    tracked = set(
+        subprocess.run(
+            ["git", "-C", str(REPO_ROOT), "ls-files"],
+            capture_output=True,
+            text=True,
+            check=True,
+        ).stdout.splitlines()
+    )
+    expected = (
+        "scripts/build_submission.py",
+        "tests/test_submission.py",
+        "tests/test_readme.py",
+        "docs/evidence/T99/traceability.md",
+        "docs/evidence/T99/fresh_clone_verify.log",
+        "docs/evidence/T99/screenshots_check.log",
+        "docs/evidence/final_run.log",
+        "docs/evidence/environment.json",
+        "results/raw_timings.csv",
+        "results/metrics.csv",
+        "figures/execution_time_vs_p.png",
+        "figures/speedup_vs_p.png",
+        "figures/efficiency_vs_p.png",
+        "figures/overhead_vs_p.png",
+        "figures/dashboard.png",
+        "README.md",
+    )
+    missing = [rel for rel in expected if rel not in tracked]
+    assert not missing, f"Required files not tracked in git: {missing}"

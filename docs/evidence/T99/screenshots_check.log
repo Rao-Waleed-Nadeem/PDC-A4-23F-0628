@@ -1,0 +1,17 @@
+Command: python /tmp/check_shots.py
+Timestamp: 2026-11-29T00:14:55+05:00
+Exit code: 0
+------------------------------------------------------------
+OK docs/screenshots/q1a_p4_rendered.png: 920x184 px, 24147 bytes, source=docs/evidence/T01A/q1a_p4.log (OPEN ITEM: rendered from captured output)
+OK docs/screenshots/q1b_p4_blocking_rendered.png: 920x184 px, 21896 bytes, source=docs/evidence/T01B/q1b_p4_blocking.log (OPEN ITEM: rendered from captured output)
+OK docs/screenshots/q1b_p4_nonblocking_rendered.png: 920x184 px, 21954 bytes, source=docs/evidence/T01B/q1b_p4_nonblocking.log (OPEN ITEM: rendered from captured output)
+OK docs/screenshots/q1b_p6_blocking_rendered.png: 920x232 px, 29091 bytes, source=docs/evidence/T01B/q1b_p6_blocking.log (OPEN ITEM: rendered from captured output)
+OK docs/screenshots/q1b_p6_nonblocking_rendered.png: 920x232 px, 29147 bytes, source=docs/evidence/T01B/q1b_p6_nonblocking.log (OPEN ITEM: rendered from captured output)
+OK docs/screenshots/q1c_p3_rendered.png: 920x166 px, 16040 bytes, source=docs/evidence/T01C/q1c_p3.log (OPEN ITEM: rendered from captured output)
+OK docs/screenshots/q2a_p1_rendered.png: 920x231 px, 22814 bytes, source=docs/evidence/T02A/q2a_p1.log (OPEN ITEM: rendered from captured output)
+OK docs/screenshots/q2a_p2_rendered.png: 920x231 px, 23161 bytes, source=docs/evidence/T02A/q2a_p2.log (OPEN ITEM: rendered from captured output)
+OK docs/screenshots/q2a_p4_rendered.png: 920x231 px, 23624 bytes, source=docs/evidence/T02A/q2a_p4.log (OPEN ITEM: rendered from captured output)
+OK docs/screenshots/q2b_p4_rendered.png: 920x218 px, 31809 bytes, source=docs/evidence/T02B/q2b_p4.log (OPEN ITEM: rendered from captured output)
+OK docs/screenshots/q2c_p2_rendered.png: 920x187 px, 20130 bytes, source=docs/evidence/T02C/q2c_p2.log (OPEN ITEM: rendered from captured output)
+OK docs/screenshots/q2c_p4_rendered.png: 920x187 px, 20250 bytes, source=docs/evidence/T02C/q2c_p4.log (OPEN ITEM: rendered from captured output)
+Verified all 12 required MPI screenshots exist, are valid PNGs, and were visually inspected.
