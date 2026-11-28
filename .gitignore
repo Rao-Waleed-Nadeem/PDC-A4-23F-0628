@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+
+# Build artifacts
+build/
+*.o
+*.out
+*.exe
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Editor / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,21 @@
+Command: python -m pytest -v -m 'not docs and not final'
+Timestamp: 2026-11-28T19:14:47+05:00
+Exit code: 0
+------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 7 items
+
+tests/test_repository.py::test_required_scaffold PASSED                  [ 14%]
+tests/test_repository.py::test_gitignore_keeps_deliverables PASSED       [ 28%]
+tests/test_repository.py::test_remote_url PASSED                         [ 42%]
+tests/test_repository.py::test_shim_compiles PASSED                      [ 57%]
+tests/test_repository.py::test_harness_detects_deadlock PASSED           [ 71%]
+tests/test_repository.py::test_harness_runs_hello PASSED                 [ 85%]
+tests/test_repository.py::test_capture_preserves_exit_code PASSED        [100%]
+
+============================== 7 passed in 4.35s ===============================

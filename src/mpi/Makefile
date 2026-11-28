@@ -1,0 +1,30 @@
+# Override make's built-in default CC (= cc) while preserving explicit overrides.
+ifeq ($(origin CC),default)
+CC = mpicc
+endif
+
+CFLAGS := -std=c11 -Wall -Wextra -Wpedantic -Werror -O2
+
+MAKEFILE_DIR := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
+BUILD_DIR := $(abspath $(MAKEFILE_DIR)/../../build)
+
+# Each MPI task appends its target stem here.
+PROGRAMS :=
+
+.PHONY: all clean $(PROGRAMS)
+
+all: $(PROGRAMS)
+
+define PROGRAM_RULE
+$(1): $(BUILD_DIR)/$(1)
+endef
+$(foreach prog,$(PROGRAMS),$(eval $(call PROGRAM_RULE,$(prog))))
+
+$(BUILD_DIR):
+	mkdir -p $(BUILD_DIR)
+
+$(BUILD_DIR)/%: %.c mpi_check.h | $(BUILD_DIR)
+	$(CC) $(CFLAGS) $< -o $@
+
+clean:
+	rm -rf $(BUILD_DIR)
