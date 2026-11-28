@@ -1,0 +1,22 @@
+Command: python -m pytest -v tests/test_readme.py
+Timestamp: 2026-11-28T22:34:56+05:00
+Exit code: 0
+------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628
+configfile: pytest.ini
+collecting ... collected 9 items
+
+tests/test_readme.py::test_sections PASSED                               [ 11%]
+tests/test_readme.py::test_specs_match PASSED                            [ 22%]
+tests/test_readme.py::test_results_table_verbatim PASSED                 [ 33%]
+tests/test_readme.py::test_table_matches_csv PASSED                      [ 44%]
+tests/test_readme.py::test_figures_embedded PASSED                       [ 55%]
+tests/test_readme.py::test_analysis_length PASSED                        [ 66%]
+tests/test_readme.py::test_analysis_terms PASSED                         [ 77%]
+tests/test_readme.py::test_no_placeholders PASSED                        [ 88%]
+tests/test_readme.py::test_required_layout PASSED                        [100%]
+
+============================== 9 passed in 0.33s ===============================
