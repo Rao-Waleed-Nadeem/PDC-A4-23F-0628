@@ -1,0 +1,23 @@
+Command: python -m pytest -v tests/test_workload.py tests/test_benchmark.py
+Timestamp: 2026-11-28T22:01:31+05:00
+Exit code: 0
+------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628
+configfile: pytest.ini
+collecting ... collected 10 items
+
+tests/test_workload.py::test_block_partition PASSED                      [ 10%]
+tests/test_workload.py::test_split_blocks PASSED                         [ 20%]
+tests/test_workload.py::test_deterministic PASSED                        [ 30%]
+tests/test_workload.py::test_parallel_equals_serial PASSED               [ 40%]
+tests/test_workload.py::test_kernel_against_reference PASSED             [ 50%]
+tests/test_workload.py::test_pi_accuracy PASSED                          [ 60%]
+tests/test_workload.py::test_invalid_arguments PASSED                    [ 70%]
+tests/test_benchmark.py::test_cli_quick_run PASSED                       [ 80%]
+tests/test_benchmark.py::test_cli_protects_results PASSED                [ 90%]
+tests/test_benchmark.py::test_committed_csv PASSED                       [100%]
+
+============================== 10 passed in 2.62s ==============================

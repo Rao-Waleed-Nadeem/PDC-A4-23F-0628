@@ -1,0 +1,10 @@
+Command: python /tmp/kernel_bench_final.py
+Timestamp: 2026-11-28T21:58:07+05:00
+Exit code: 0
+------------------------------------------------------------
+Kernel selection benchmark at n=10000000 (5 runs each, single-threaded)
+A: PCG64 float64 count_nonzero: median=0.135599s, min=0.130177s, max=0.141834s, pi=3.141645, err=0.000053
+B: SFC64 float32 preallocated in-place: median=0.047370s, min=0.045965s, max=0.048330s, pi=3.140947, err=0.000646
+C: SFC64 raw uint64 31-bit split: median=0.085636s, min=0.051441s, max=0.172635s, pi=3.141128, err=0.000464
+Selected fastest kernel: B: SFC64 float32 preallocated in-place (median 0.047370s)
+Quick accuracy check for B at n=1000000: pi=3.141236, err=0.000357
