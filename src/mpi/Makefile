@@ -9,7 +9,7 @@ MAKEFILE_DIR := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
 BUILD_DIR := $(abspath $(MAKEFILE_DIR)/../../build)
 
 # Each MPI task appends its target stem here.
-PROGRAMS := q1a_message_chain q1b_ring_blocking q1b_ring_nonblocking
+PROGRAMS := q1a_message_chain q1b_ring_blocking q1b_ring_nonblocking q1c_all_to_all
 
 .PHONY: all clean $(PROGRAMS)
 
