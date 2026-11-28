@@ -1,0 +1,9 @@
+Command: mpirun --oversubscribe -np 4 build/q2b_prime_counter 2 100000
+Timestamp: 2026-11-28T21:40:29+05:00
+Exit code: 0
+------------------------------------------------------------
+Process 0: range [2, 25001], local prime count = 2762
+Process 1: range [25002, 50001], local prime count = 2371
+Process 2: range [50002, 75001], local prime count = 2260
+Process 3: range [75002, 100000], local prime count = 2199
+Total primes between 2 and 100000: 9592

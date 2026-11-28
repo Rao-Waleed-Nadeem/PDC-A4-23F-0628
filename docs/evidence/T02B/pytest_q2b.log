@@ -1,0 +1,20 @@
+Command: python -m pytest -v tests/test_q2b.py
+Timestamp: 2026-11-28T21:40:46+05:00
+Exit code: 0
+------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628
+configfile: pytest.ini
+collecting ... collected 7 items
+
+tests/test_q2b.py::test_compile PASSED                                   [ 14%]
+tests/test_q2b.py::test_reference_table PASSED                           [ 28%]
+tests/test_q2b.py::test_oracle_sieve PASSED                              [ 42%]
+tests/test_q2b.py::test_coverage PASSED                                  [ 57%]
+tests/test_q2b.py::test_bad_arguments PASSED                             [ 71%]
+tests/test_q2b.py::test_trace PASSED                                     [ 85%]
+tests/test_q2b.py::test_source_rules PASSED                              [100%]
+
+============================== 7 passed in 14.15s ==============================
