@@ -14,6 +14,7 @@ MPI_SRC_DIR = REPO_ROOT / "src" / "mpi"
 
 RING_VERSIONS = [
     pytest.param("blocking", "q1b_ring_blocking", id="blocking"),
+    pytest.param("nonblocking", "q1b_ring_nonblocking", id="nonblocking"),
 ]
 
 COMMON_FORBIDDEN_APIS = (
@@ -129,6 +130,21 @@ def test_extra_sizes(mode: str, target: str) -> None:
         lines = [line.strip() for line in res.stdout.splitlines() if line.strip()]
         assert len(lines) == p
         assert set(lines) == _expected_ring_lines(p)
+
+
+def test_versions_identical() -> None:
+    """Blocking and non-blocking ring programs produce identical sorted output at p=4 and p=6."""
+    exe_block = mpi_helpers.build("q1b_ring_blocking")
+    exe_nonblock = mpi_helpers.build("q1b_ring_nonblocking")
+    for p in (4, 6):
+        res_block = mpi_helpers.run_mpi(p, exe_block, timeout=30.0)
+        res_nonblock = mpi_helpers.run_mpi(p, exe_nonblock, timeout=30.0)
+        assert res_block.returncode == 0, res_block.stderr
+        assert res_nonblock.returncode == 0, res_nonblock.stderr
+        lines_block = sorted(line.strip() for line in res_block.stdout.splitlines() if line.strip())
+        lines_nonblock = sorted(line.strip() for line in res_nonblock.stdout.splitlines() if line.strip())
+        assert lines_block == lines_nonblock
+        assert set(lines_block) == _expected_ring_lines(p)
 
 
 @pytest.mark.parametrize("mode,target", RING_VERSIONS)

@@ -1,0 +1,30 @@
+Command: python -m pytest -v tests/test_q1b.py
+Timestamp: 2026-11-28T21:19:44+05:00
+Exit code: 0
+------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628
+configfile: pytest.ini
+collecting ... collected 17 items
+
+tests/test_q1b.py::test_compile[blocking] PASSED                         [  5%]
+tests/test_q1b.py::test_compile[nonblocking] PASSED                      [ 11%]
+tests/test_q1b.py::test_ring_output[blocking] PASSED                     [ 17%]
+tests/test_q1b.py::test_ring_output[nonblocking] PASSED                  [ 23%]
+tests/test_q1b.py::test_extra_sizes[blocking] PASSED                     [ 29%]
+tests/test_q1b.py::test_extra_sizes[nonblocking] PASSED                  [ 35%]
+tests/test_q1b.py::test_versions_identical PASSED                        [ 41%]
+tests/test_q1b.py::test_no_deadlock_repeated[blocking] PASSED            [ 47%]
+tests/test_q1b.py::test_no_deadlock_repeated[nonblocking] PASSED         [ 52%]
+tests/test_q1b.py::test_synchronous_mode[blocking] PASSED                [ 58%]
+tests/test_q1b.py::test_synchronous_mode[nonblocking] PASSED             [ 64%]
+tests/test_q1b.py::test_trace[blocking] PASSED                           [ 70%]
+tests/test_q1b.py::test_trace[nonblocking] PASSED                        [ 76%]
+tests/test_q1b.py::test_rejects_p1[blocking] PASSED                      [ 82%]
+tests/test_q1b.py::test_rejects_p1[nonblocking] PASSED                   [ 88%]
+tests/test_q1b.py::test_source_rules[blocking] PASSED                    [ 94%]
+tests/test_q1b.py::test_source_rules[nonblocking] PASSED                 [100%]
+
+============================= 17 passed in 47.73s ==============================
