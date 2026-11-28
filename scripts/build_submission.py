@@ -472,11 +472,14 @@ def build_pdf(repo: Path, out_pdf: Path) -> Path:
         story.append(Preformatted(metrics_block, pre_style))
         story.append(Spacer(1, 10))
 
-        story.append(Paragraph("Automated Performance Figures", h3_style))
-        for cap_txt, fig_rel in FIGURES:
+        fig_heading = Paragraph("Automated Performance Figures", h3_style)
+        for idx, (cap_txt, fig_rel) in enumerate(FIGURES):
             max_h = 3.5 * inch if "dashboard" in fig_rel else 2.9 * inch
             fig_img = _scaled_image(repo / fig_rel, max_w=avail_w, max_h=max_h)
-            story.append(KeepTogether([fig_img, Paragraph(escape(cap_txt), caption_style)]))
+            group = [fig_img, Paragraph(escape(cap_txt), caption_style)]
+            if idx == 0:
+                group.insert(0, fig_heading)
+            story.append(KeepTogether(group))
 
         story.append(Paragraph("Performance & Scalability Analysis (from README.md)", h2_style))
         for para_txt in _extract_readme_analysis_paragraphs(repo):
