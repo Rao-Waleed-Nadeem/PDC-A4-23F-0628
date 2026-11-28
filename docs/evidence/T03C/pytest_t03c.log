@@ -1,0 +1,21 @@
+Command: python -m pytest -v tests/test_plot.py
+Timestamp: 2026-11-28T22:17:18+05:00
+Exit code: 0
+------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628
+configfile: pytest.ini
+collecting ... collected 8 items
+
+tests/test_plot.py::test_five_files PASSED                               [ 12%]
+tests/test_plot.py::test_titles_labels_legends PASSED                    [ 25%]
+tests/test_plot.py::test_line_data PASSED                                [ 37%]
+tests/test_plot.py::test_ideal_line PASSED                               [ 50%]
+tests/test_plot.py::test_dashboard PASSED                                [ 62%]
+tests/test_plot.py::test_regeneration PASSED                             [ 75%]
+tests/test_plot.py::test_bad_input PASSED                                [ 87%]
+tests/test_plot.py::test_pipeline_quick PASSED                           [100%]
+
+============================== 8 passed in 21.94s ==============================

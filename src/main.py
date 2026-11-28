@@ -19,6 +19,7 @@ if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
 import metrics  # noqa: E402
+import plot  # noqa: E402
 import workload  # noqa: E402
 
 DEFAULT_SIZES = (1_000_000, 10_000_000, 100_000_000)
@@ -209,11 +210,13 @@ def main(argv: Sequence[str] | None = None) -> int:
         runs=args.runs,
         output_dir=args.output_dir,
     )
+    metrics_csv_path = args.output_dir / "metrics.csv"
     metrics.run_metrics(
         input_path=raw_csv_path,
-        output_path=args.output_dir / "metrics.csv",
+        output_path=metrics_csv_path,
         expected_runs=args.runs,
     )
+    plot.run_plots(input_path=metrics_csv_path, outdir=args.figures_dir)
     return 0
 
 
