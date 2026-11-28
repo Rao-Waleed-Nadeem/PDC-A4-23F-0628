@@ -1,0 +1,21 @@
+Command: python -m pytest -v tests/test_q2a.py
+Timestamp: 2026-11-28T21:34:22+05:00
+Exit code: 0
+------------------------------------------------------------
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/HP/Downloads/pdc-workflow/PDC-A4-23F-0628
+configfile: pytest.ini
+collecting ... collected 8 items
+
+tests/test_q2a.py::test_compile PASSED                                   [ 12%]
+tests/test_q2a.py::test_required_p PASSED                                [ 25%]
+tests/test_q2a.py::test_extra_p PASSED                                   [ 37%]
+tests/test_q2a.py::test_indivisible_p PASSED                             [ 50%]
+tests/test_q2a.py::test_oracle PASSED                                    [ 62%]
+tests/test_q2a.py::test_fail_path PASSED                                 [ 75%]
+tests/test_q2a.py::test_trace PASSED                                     [ 87%]
+tests/test_q2a.py::test_source_rules PASSED                              [100%]
+
+============================== 8 passed in 9.03s ===============================

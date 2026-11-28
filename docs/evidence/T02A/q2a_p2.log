@@ -1,0 +1,10 @@
+Command: mpirun --oversubscribe -np 2 build/q2a_array_sum
+Timestamp: 2026-11-28T21:34:09+05:00
+Exit code: 0
+------------------------------------------------------------
+Processes: 2
+Elements per process: 500000
+Global sum: 500000500000
+Expected sum: 500000500000
+Verification: PASS
+Elapsed time: 0.001558 seconds
