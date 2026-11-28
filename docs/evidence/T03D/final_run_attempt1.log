@@ -1,0 +1,120 @@
+Command: python src/main.py
+Timestamp: 2026-11-28T22:27:06+05:00
+Exit code: 0
+------------------------------------------------------------
+Starting benchmark (multiprocessing start_method=fork)
+[run 1/5] pi_serial n=1000000 p=1 time=0.006783s hits=785309
+[run 1/5] pi_parallel n=1000000 p=1 time=0.012813s hits=785309
+[run 1/5] pi_parallel n=1000000 p=2 time=0.011272s hits=785309
+[run 1/5] pi_parallel n=1000000 p=4 time=0.016329s hits=785309
+[run 1/5] pi_parallel n=1000000 p=8 time=0.032646s hits=785309
+[run 1/5] pi_serial n=10000000 p=1 time=0.049398s hits=7852367
+[run 1/5] pi_parallel n=10000000 p=1 time=0.055638s hits=7852367
+[run 1/5] pi_parallel n=10000000 p=2 time=0.038202s hits=7852367
+[run 1/5] pi_parallel n=10000000 p=4 time=0.066881s hits=7852367
+[run 1/5] pi_parallel n=10000000 p=8 time=0.150427s hits=7852367
+[run 1/5] pi_serial n=100000000 p=1 time=0.530915s hits=78542907
+[run 1/5] pi_parallel n=100000000 p=1 time=0.624731s hits=78542907
+[run 1/5] pi_parallel n=100000000 p=2 time=0.305081s hits=78542907
+[run 1/5] pi_parallel n=100000000 p=4 time=0.213520s hits=78542907
+[run 1/5] pi_parallel n=100000000 p=8 time=0.239106s hits=78542907
+[run 2/5] pi_serial n=1000000 p=1 time=0.005136s hits=785309
+[run 2/5] pi_parallel n=1000000 p=1 time=0.010959s hits=785309
+[run 2/5] pi_parallel n=1000000 p=2 time=0.009054s hits=785309
+[run 2/5] pi_parallel n=1000000 p=4 time=0.014282s hits=785309
+[run 2/5] pi_parallel n=1000000 p=8 time=0.024207s hits=785309
+[run 2/5] pi_serial n=10000000 p=1 time=0.044273s hits=7852367
+[run 2/5] pi_parallel n=10000000 p=1 time=0.052503s hits=7852367
+[run 2/5] pi_parallel n=10000000 p=2 time=0.035387s hits=7852367
+[run 2/5] pi_parallel n=10000000 p=4 time=0.034705s hits=7852367
+[run 2/5] pi_parallel n=10000000 p=8 time=0.045744s hits=7852367
+[run 2/5] pi_serial n=100000000 p=1 time=0.450360s hits=78542907
+[run 2/5] pi_parallel n=100000000 p=1 time=0.446857s hits=78542907
+[run 2/5] pi_parallel n=100000000 p=2 time=0.279674s hits=78542907
+[run 2/5] pi_parallel n=100000000 p=4 time=0.222705s hits=78542907
+[run 2/5] pi_parallel n=100000000 p=8 time=0.248800s hits=78542907
+[run 3/5] pi_serial n=1000000 p=1 time=0.004910s hits=785309
+[run 3/5] pi_parallel n=1000000 p=1 time=0.011153s hits=785309
+[run 3/5] pi_parallel n=1000000 p=2 time=0.010005s hits=785309
+[run 3/5] pi_parallel n=1000000 p=4 time=0.016214s hits=785309
+[run 3/5] pi_parallel n=1000000 p=8 time=0.025302s hits=785309
+[run 3/5] pi_serial n=10000000 p=1 time=0.045851s hits=7852367
+[run 3/5] pi_parallel n=10000000 p=1 time=0.054937s hits=7852367
+[run 3/5] pi_parallel n=10000000 p=2 time=0.033249s hits=7852367
+[run 3/5] pi_parallel n=10000000 p=4 time=0.034607s hits=7852367
+[run 3/5] pi_parallel n=10000000 p=8 time=0.044894s hits=7852367
+[run 3/5] pi_serial n=100000000 p=1 time=0.450818s hits=78542907
+[run 3/5] pi_parallel n=100000000 p=1 time=0.748005s hits=78542907
+[run 3/5] pi_parallel n=100000000 p=2 time=0.273151s hits=78542907
+[run 3/5] pi_parallel n=100000000 p=4 time=0.248911s hits=78542907
+[run 3/5] pi_parallel n=100000000 p=8 time=0.232425s hits=78542907
+[run 4/5] pi_serial n=1000000 p=1 time=0.005720s hits=785309
+[run 4/5] pi_parallel n=1000000 p=1 time=0.009553s hits=785309
+[run 4/5] pi_parallel n=1000000 p=2 time=0.012937s hits=785309
+[run 4/5] pi_parallel n=1000000 p=4 time=0.013433s hits=785309
+[run 4/5] pi_parallel n=1000000 p=8 time=0.024806s hits=785309
+[run 4/5] pi_serial n=10000000 p=1 time=0.044138s hits=7852367
+[run 4/5] pi_parallel n=10000000 p=1 time=0.049827s hits=7852367
+[run 4/5] pi_parallel n=10000000 p=2 time=0.033739s hits=7852367
+[run 4/5] pi_parallel n=10000000 p=4 time=0.033018s hits=7852367
+[run 4/5] pi_parallel n=10000000 p=8 time=0.045703s hits=7852367
+[run 4/5] pi_serial n=100000000 p=1 time=0.438324s hits=78542907
+[run 4/5] pi_parallel n=100000000 p=1 time=0.448145s hits=78542907
+[run 4/5] pi_parallel n=100000000 p=2 time=0.268489s hits=78542907
+[run 4/5] pi_parallel n=100000000 p=4 time=0.212482s hits=78542907
+[run 4/5] pi_parallel n=100000000 p=8 time=0.223351s hits=78542907
+[run 5/5] pi_serial n=1000000 p=1 time=0.004824s hits=785309
+[run 5/5] pi_parallel n=1000000 p=1 time=0.012268s hits=785309
+[run 5/5] pi_parallel n=1000000 p=2 time=0.008620s hits=785309
+[run 5/5] pi_parallel n=1000000 p=4 time=0.014257s hits=785309
+[run 5/5] pi_parallel n=1000000 p=8 time=0.024808s hits=785309
+[run 5/5] pi_serial n=10000000 p=1 time=0.044363s hits=7852367
+[run 5/5] pi_parallel n=10000000 p=1 time=0.047400s hits=7852367
+[run 5/5] pi_parallel n=10000000 p=2 time=0.034446s hits=7852367
+[run 5/5] pi_parallel n=10000000 p=4 time=0.030637s hits=7852367
+[run 5/5] pi_parallel n=10000000 p=8 time=0.046397s hits=7852367
+[run 5/5] pi_serial n=100000000 p=1 time=0.434244s hits=78542907
+[run 5/5] pi_parallel n=100000000 p=1 time=0.555159s hits=78542907
+[run 5/5] pi_parallel n=100000000 p=2 time=0.338071s hits=78542907
+[run 5/5] pi_parallel n=100000000 p=4 time=0.295028s hits=78542907
+[run 5/5] pi_parallel n=100000000 p=8 time=0.239825s hits=78542907
+WARNING: spread max/min=1.501 > 1.5 for pi_parallel n=1000000 p=2 (min=0.008620s, max=0.012937s)
+WARNING: spread max/min=2.183 > 1.5 for pi_parallel n=10000000 p=4 (min=0.030637s, max=0.066881s)
+WARNING: spread max/min=3.351 > 1.5 for pi_parallel n=10000000 p=8 (min=0.044894s, max=0.150427s)
+WARNING: spread max/min=1.674 > 1.5 for pi_parallel n=100000000 p=1 (min=0.446857s, max=0.748005s)
+n=1000000, hits=785309, pi=3.141236, abs_error=0.000357
+n=10000000, hits=7852367, pi=3.140947, abs_error=0.000646
+n=100000000, hits=78542907, pi=3.141716, abs_error=0.000124
+=== PERFORMANCE METRICS ===
+        n | p |  T_S (s) |  T_P (s) | Speedup | Efficiency | Cost (s) | Overhead (s) | Serial frac f
+----------+---+----------+----------+---------+------------+----------+--------------+--------------
+  1000000 | 1 | 0.005136 | 0.011153 |  0.4605 |     0.4605 | 0.011153 |     0.006017 |           N/A
+  1000000 | 2 | 0.005136 | 0.010005 |  0.5133 |     0.2567 | 0.020010 |     0.014874 |        2.8960
+  1000000 | 4 | 0.005136 | 0.014282 |  0.3596 |     0.0899 | 0.057128 |     0.051992 |        3.3744
+  1000000 | 8 | 0.005136 | 0.024808 |  0.2070 |     0.0259 | 0.198464 |     0.193328 |        5.3774
+
+ 10000000 | 1 | 0.044363 | 0.052503 |  0.8450 |     0.8450 | 0.052503 |     0.008140 |           N/A
+ 10000000 | 2 | 0.044363 | 0.034446 |  1.2879 |     0.6439 | 0.068892 |     0.024529 |        0.5529
+ 10000000 | 4 | 0.044363 | 0.034607 |  1.2819 |     0.3205 | 0.138428 |     0.094065 |        0.7068
+ 10000000 | 8 | 0.044363 | 0.045744 |  0.9698 |     0.1212 | 0.365952 |     0.321589 |        1.0356
+
+100000000 | 1 | 0.450360 | 0.555159 |  0.8112 |     0.8112 | 0.555159 |     0.104799 |           N/A
+100000000 | 2 | 0.450360 | 0.279674 |  1.6103 |     0.8052 | 0.559348 |     0.108988 |        0.2420
+100000000 | 4 | 0.450360 | 0.222705 |  2.0222 |     0.5056 | 0.890820 |     0.440460 |        0.3260
+100000000 | 8 | 0.450360 | 0.239106 |  1.8835 |     0.2354 | 1.912848 |     1.462488 |        0.4639
+
+Notes:
+- Amdahl serial fraction f is undefined at p = 1 (shown as N/A).
+- Unclamped rows with overhead/noise anomalies: (n=1000000, p=1: S < 1); (n=1000000, p=2: S < 1, f > 1);
+  (n=1000000, p=4: S < 1, f > 1); (n=1000000, p=8: S < 1, f > 1); (n=10000000, p=1: S < 1); (n=10000000,
+  p=8: S < 1, f > 1); (n=100000000, p=1: S < 1). These arise when pool startup/IPC dominates small n, or
+  from cache/OS jitter.
+
+Bonus -- Isoefficiency estimate for E >= 0.60:
+  p=1: n* = ~2,305,892 (interpolated)
+  p=2: n* = ~7,700,445 (interpolated)
+  p=4: n* = not attainable under fitted model
+  p=8: n* = not attainable under fitted model
+  Doubling growth n(2p)/n(p): 1->2: 3.34x, 2->4: n/a, 4->8: n/a
+  Empirical estimate from 3 measured problem sizes on one machine.
+=== END METRICS ===
