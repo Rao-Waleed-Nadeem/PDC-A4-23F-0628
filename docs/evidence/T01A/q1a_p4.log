@@ -1,0 +1,8 @@
+Command: mpirun --oversubscribe -np 4 build/q1a_message_chain
+Timestamp: 2026-11-28T19:19:24+05:00
+Exit code: 0
+------------------------------------------------------------
+Process 0: initialized x = 42, sent 42 to P1
+Process 1: received 42 from P0, sent 84 to P2
+Process 3: received 94 from P2, final value = 94
+Process 2: received 84 from P1, sent 94 to P3
