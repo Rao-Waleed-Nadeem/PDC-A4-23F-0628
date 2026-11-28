@@ -18,6 +18,7 @@ REPO_ROOT = SRC_DIR.parent
 if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
+import metrics  # noqa: E402
 import workload  # noqa: E402
 
 DEFAULT_SIZES = (1_000_000, 10_000_000, 100_000_000)
@@ -202,11 +203,16 @@ def run_benchmark(
 def main(argv: Sequence[str] | None = None) -> int:
     """CLI entry point."""
     args = parse_args(argv)
-    run_benchmark(
+    raw_csv_path = run_benchmark(
         sizes=args.sizes,
         procs=args.procs,
         runs=args.runs,
         output_dir=args.output_dir,
+    )
+    metrics.run_metrics(
+        input_path=raw_csv_path,
+        output_path=args.output_dir / "metrics.csv",
+        expected_runs=args.runs,
     )
     return 0
 
